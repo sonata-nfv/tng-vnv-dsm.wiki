@@ -8,6 +8,6 @@ In this wiki, you can find additional information about the 5GTANGO Test Recomme
 The documentation produced can be found in the following pages:
 * [Introduction](https://github.com/sonata-nfv/tng-vnv-dsm/wiki/Introduction)
 * [Installation](https://github.com/sonata-nfv/tng-vnv-dsm/wiki/Installation)
-* [Interactions(https://github.com/sonata-nfv/tng-vnv-dsm/wiki/Interactions)
+* [Interactions](https://github.com/sonata-nfv/tng-vnv-dsm/wiki/Interactions)
 * [API Specification](https://github.com/sonata-nfv/tng-vnv-dsm/wiki/API-Specification)
 * [Logging](https://github.com/sonata-nfv/tng-vnv-dsm/wiki/Logging)
